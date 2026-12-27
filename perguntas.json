@@ -1,0 +1,926 @@
+[
+  {
+    "id": 1,
+    "category": "Pegadinha",
+    "text": "Quando eu tinha 10 anos, meu irmão tinha metade da minha idade. Hoje tenho 40. Quantos anos ele tem?",
+    "options": [
+      "30",
+      "20",
+      "5",
+      "35"
+    ],
+    "answer": 3,
+    "explanation": "Ele é 5 anos mais novo. A diferença continua a mesma: 40 − 5 = 35.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 2,
+    "category": "Pegadinha",
+    "text": "Um galo põe um ovo no topo de um telhado. Para que lado o ovo cai?",
+    "options": [
+      "Esquerda",
+      "Direita",
+      "Depende do vento",
+      "Nenhuma das alternativas"
+    ],
+    "answer": 3,
+    "explanation": "O telhado é só uma distração. Galo não põe ovo!",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 3,
+    "category": "Pegadinha",
+    "text": "Um avião cai exatamente na fronteira entre Brasil e Argentina. Onde se enterram os sobreviventes?",
+    "options": [
+      "No Brasil",
+      "Na Argentina",
+      "Metade em cada país",
+      "Nenhuma das alternativas"
+    ],
+    "answer": 3,
+    "explanation": "Sobreviventes estão vivos. Não se enterram sobreviventes.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 4,
+    "category": "Pegadinha",
+    "text": "Quantos meses do ano têm 28 dias?",
+    "options": [
+      "1",
+      "2",
+      "Todos",
+      "Só em ano bissexto"
+    ],
+    "answer": 2,
+    "explanation": "Todos os meses têm 28 dias. A pergunta não diz que eles têm somente 28 dias.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 5,
+    "category": "Pegadinha",
+    "text": "Você ultrapassa o segundo colocado em uma corrida. Em que posição fica?",
+    "options": [
+      "Primeiro",
+      "Segundo",
+      "Terceiro",
+      "Último"
+    ],
+    "answer": 1,
+    "explanation": "Você ocupa a posição de quem ultrapassou: segundo lugar.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 6,
+    "category": "Pegadinha",
+    "text": "Há 3 maçãs na mesa. Você pega 2. Com quantas maçãs você fica?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "Todas"
+    ],
+    "answer": 2,
+    "explanation": "Você fica com as duas maçãs que pegou.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 7,
+    "category": "Pegadinha",
+    "text": "O pai de Maria tem cinco filhas: Nana, Nene, Nini, Nono e…?",
+    "options": [
+      "Nunu",
+      "Nona",
+      "Maria",
+      "Neném"
+    ],
+    "answer": 2,
+    "explanation": "O enunciado já entregou: ele é o pai de Maria.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 8,
+    "category": "Pegadinha",
+    "text": "Você tem 12 ovos. Quebra 3, frita 3 e come 3. Quantos ovos restam inteiros?",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "O café da manhã acabou"
+    ],
+    "answer": 2,
+    "explanation": "A pegadinha considera os mesmos três ovos: você os quebra, frita e come. Restam 12 − 3 = 9 inteiros.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 9,
+    "category": "Pegadinha",
+    "text": "Você está em um quarto escuro, frio e sem luz. Tem um fósforo, uma vela e um lampião. O que acende primeiro?",
+    "options": [
+      "A vela",
+      "O lampião",
+      "O quarto",
+      "O fósforo"
+    ],
+    "answer": 3,
+    "explanation": "Para acender a vela ou o lampião, primeiro você acende o fósforo.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 10,
+    "category": "Pegadinha",
+    "text": "Um trem elétrico vai para o norte e o vento sopra para o sul. Para onde vai a fumaça?",
+    "options": [
+      "Norte",
+      "Sul",
+      "Para cima",
+      "Nenhuma das alternativas"
+    ],
+    "answer": 3,
+    "explanation": "O trem é elétrico. A fumaça só apareceu na sua imaginação.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 11,
+    "category": "Pegadinha",
+    "text": "Anteontem foi sábado. Que dia será amanhã?",
+    "options": [
+      "Domingo",
+      "Segunda-feira",
+      "Terça-feira",
+      "Quarta-feira"
+    ],
+    "answer": 2,
+    "explanation": "Se anteontem foi sábado, ontem foi domingo, hoje é segunda e amanhã é terça.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 12,
+    "category": "Pegadinha",
+    "text": "Quantos animais Moisés levou na arca?",
+    "options": [
+      "Todos",
+      "Um casal de cada",
+      "Sete casais de cada",
+      "Nenhuma das alternativas"
+    ],
+    "answer": 3,
+    "explanation": "Quem construiu a arca foi Noé, não Moisés.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 13,
+    "category": "Pegadinha",
+    "text": "O que pesa mais: 1 kg de ferro ou 1 kg de algodão?",
+    "options": [
+      "O ferro",
+      "O algodão",
+      "Pesam o mesmo",
+      "Depende da balança"
+    ],
+    "answer": 2,
+    "explanation": "Um quilograma é um quilograma, seja de ferro ou de algodão.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 14,
+    "category": "Pegadinha",
+    "text": "Você é o motorista de um ônibus. Sobem 8 pessoas e descem 3. Quem dirige?",
+    "options": [
+      "As 5 que sobraram",
+      "O cobrador",
+      "Você",
+      "Ninguém"
+    ],
+    "answer": 2,
+    "explanation": "A primeira frase diz que você é o motorista.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 15,
+    "category": "Pegadinha",
+    "text": "O que há no meio do Ovo?",
+    "options": [
+      "Gema",
+      "Clara",
+      "V",
+      "Um pintinho"
+    ],
+    "answer": 2,
+    "explanation": "A pergunta é sobre a palavra: o-V-o.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 18,
+    "category": "Pegadinha",
+    "text": "Há 10 peixes em um aquário. Dois morreram. Quantos peixes há no aquário?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "Nenhuma das alternativas"
+    ],
+    "answer": 1,
+    "explanation": "Os dois peixes mortos continuam no aquário.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 27,
+    "category": "Pegadinha",
+    "text": "Um homem constrói uma casa com as quatro paredes voltadas para o sul. Um urso passa pela janela. De que cor é o urso?",
+    "options": [
+      "Marrom",
+      "Preto",
+      "Branco",
+      "Cinza"
+    ],
+    "answer": 2,
+    "explanation": "Na lógica da charada, a casa está no Polo Norte: todas as direções levam ao sul. O urso da pegadinha é um urso polar, branco.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 28,
+    "category": "Pegadinha",
+    "text": "Oito homens construíram um muro em 10 horas. Quanto tempo quatro homens levarão para construir o mesmo muro?",
+    "options": [
+      "20 horas",
+      "5 horas",
+      "Nenhuma das alternativas",
+      "40 horas"
+    ],
+    "answer": 2,
+    "explanation": "O mesmo muro já foi construído pelos oito homens. A pergunta não pediu outro muro igual.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 32,
+    "category": "Pegadinha",
+    "text": "Uma galinha botou um ovo na fronteira entre o Brasil e o Chile. A quem pertence o ovo?",
+    "options": [
+      "Brasil",
+      "Chile",
+      "Galinha",
+      "Ninguém"
+    ],
+    "answer": 3,
+    "explanation": "Brasil e Chile não fazem fronteira. A galinha foi parar numa fronteira inventada!",
+    "difficulty": "Média"
+  },
+  {
+    "id": 33,
+    "category": "Conhecimentos",
+    "text": "O que é IPCA?",
+    "options": [
+      "Índice Nacional de Preços ao Consumidor Amplo",
+      "Instituto de Pesquisa da Câmara",
+      "Instrumento Pluviométrico Catalisador",
+      "Intermediação de Pares Atômicos"
+    ],
+    "answer": 0,
+    "explanation": "IPCA significa Índice Nacional de Preços ao Consumidor Amplo, calculado pelo IBGE.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 36,
+    "category": "Curiosidades",
+    "text": "Qual é o maior mamífero do mundo?",
+    "options": [
+      "Elefante",
+      "Baleia-azul",
+      "Vaca",
+      "King Kong"
+    ],
+    "answer": 1,
+    "explanation": "A baleia-azul é o maior mamífero do mundo. King Kong só entra na disputa no cinema!",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 44,
+    "category": "Pegadinha",
+    "text": "“Barney” é um personagem do desenho “Flintstones”. Qual é a raiz quadrada de 196?",
+    "options": [
+      "19",
+      "12",
+      "14",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "É 14, pois 14 × 14 = 196. O Barney só apareceu para distrair!",
+    "difficulty": "Média"
+  },
+  {
+    "id": 46,
+    "category": "Conhecimentos",
+    "text": "Qual é o valor aproximado de pi?",
+    "options": [
+      "1.000",
+      "R$ 5,50",
+      "3,14",
+      "50 ml"
+    ],
+    "answer": 2,
+    "explanation": "Pi vale aproximadamente 3,14. Não vem com preço nem se mede em mililitros!",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 50,
+    "category": "Pegadinha",
+    "text": "Quantos estados existem no Brasil? Dica: quem perguntou foi a professora de química, pensando nos estados físicos clássicos da matéria.",
+    "options": [
+      "26",
+      "25",
+      "3",
+      "26 + o Distrito Federal"
+    ],
+    "answer": 2,
+    "explanation": "A pegadinha pede os três estados físicos clássicos da matéria: sólido, líquido e gasoso.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 52,
+    "category": "Conhecimentos",
+    "text": "Como é chamado um ano que possui 366 dias?",
+    "options": [
+      "Trissexto",
+      "Bissexto",
+      "Longo",
+      "Não é chamado de nada"
+    ],
+    "answer": 1,
+    "explanation": "Um ano com 366 dias é chamado de bissexto. Fevereiro ganha o dia 29.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 53,
+    "category": "Conhecimentos",
+    "text": "Quantos lados tem um octógono?",
+    "options": [
+      "2",
+      "5",
+      "8",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "Um octógono é um polígono com oito lados.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 54,
+    "category": "Curiosidades",
+    "text": "Os símbolos Na, Fe, Cu e O representam quais elementos da tabela periódica?",
+    "options": [
+      "Níquel, ferro, cálcio e ouro",
+      "Sódio, ferro, cobre e oxigênio",
+      "Sódio, flúor, carbono e ouro",
+      "Nárnia, ferrugem, cupcake e orégano"
+    ],
+    "answer": 1,
+    "explanation": "Na é sódio, Fe é ferro, Cu é cobre e O é oxigênio.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 55,
+    "category": "Curiosidades",
+    "text": "O que é uma estalactite?",
+    "options": [
+      "Formação mineral que pende do teto de cavernas",
+      "Lesão vertebral",
+      "Inflamação do osso",
+      "Dente característico do tubarão"
+    ],
+    "answer": 0,
+    "explanation": "A estalactite cresce a partir do teto da caverna. A estalagmite cresce a partir do chão.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 57,
+    "category": "Conhecimentos",
+    "text": "No Brasil, uma arroba, como unidade de massa, equivale a quantos quilos?",
+    "options": [
+      "Dez",
+      "Doze",
+      "Quinze",
+      "Cinco"
+    ],
+    "answer": 2,
+    "explanation": "No uso comercial brasileiro, uma arroba corresponde a quinze quilos.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 60,
+    "category": "Curiosidades",
+    "text": "Quantas são as leis do movimento de Newton?",
+    "options": [
+      "Três",
+      "Seis",
+      "Dez",
+      "Quatro"
+    ],
+    "answer": 0,
+    "explanation": "São três: a lei da inércia, o princípio fundamental da dinâmica e a lei da ação e reação.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 61,
+    "category": "Pegadinha",
+    "text": "O que é, o que é: é filho do seu avô e não é sua mãe, seu tio ou sua tia?",
+    "options": [
+      "Meu sobrinho",
+      "Meu pai",
+      "Meu vizinho",
+      "Nenhuma das alternativas"
+    ],
+    "answer": 1,
+    "explanation": "É o seu pai, que é filho do seu avô paterno.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 67,
+    "category": "Pegadinha",
+    "text": "Um tijolo pesa 1 quilo mais metade do próprio peso. Quanto pesa o tijolo inteiro?",
+    "options": [
+      "3 quilos",
+      "1 quilo",
+      "2 quilos",
+      "Depende da cor do tijolo"
+    ],
+    "answer": 2,
+    "explanation": "Se o tijolo inteiro pesa 1 quilo mais a sua metade, essa metade pesa 1 quilo. Portanto, o inteiro pesa 2 quilos.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 72,
+    "category": "Curiosidades",
+    "text": "Qual é o maior órgão do corpo humano?",
+    "options": [
+      "Intestino",
+      "Coração",
+      "Pele",
+      "Fígado"
+    ],
+    "answer": 2,
+    "explanation": "A pele é o maior órgão do corpo humano e recobre sua superfície externa.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 78,
+    "category": "Curiosidades",
+    "text": "Qual destes animais não é um mamífero?",
+    "options": [
+      "Ornitorrinco",
+      "Morcego",
+      "Iguana",
+      "Golfinho"
+    ],
+    "answer": 2,
+    "explanation": "A iguana é um réptil. Ornitorrinco, morcego e golfinho são mamíferos.",
+    "difficulty": "Fácil"
+  },
+  {
+    "id": 79,
+    "category": "Curiosidades",
+    "text": "Como é conhecida a terceira lei do movimento de Newton?",
+    "options": [
+      "Lei da ação e reação",
+      "Lei da inércia",
+      "Lei da gravitação universal",
+      "Lei do menor esforço"
+    ],
+    "answer": 0,
+    "explanation": "É a lei da ação e reação: dois corpos exercem um sobre o outro forças de mesma intensidade e sentidos opostos.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 83,
+    "category": "Pegadinha",
+    "text": "Qual é maior: 30% de 50 ou 50% de 30?",
+    "options": [
+      "30% de 50",
+      "50% de 30",
+      "Depende",
+      "São iguais"
+    ],
+    "answer": 3,
+    "explanation": "Os dois cálculos resultam em 15.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 89,
+    "category": "Pegadinha",
+    "text": "Dois pais e dois filhos foram ao cinema. Cada pessoa comprou um ingresso. Qual é a menor quantidade possível de ingressos comprados?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "São três pessoas: avô, pai e filho. O pai também é filho do avô.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 103,
+    "category": "Pegadinha",
+    "text": "Um casal tem cinco filhos homens. Cada um dos filhos tem exatamente uma irmã. Quantas pessoas compõem essa família, contando os pais e todos os filhos?",
+    "options": [
+      "12",
+      "10",
+      "7",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Os cinco irmãos compartilham a mesma irmã. São seis filhos e dois pais.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 110,
+    "category": "Pegadinha",
+    "text": "Qual destes números, escrito por extenso, possui exatamente a quantidade de letras que representa?",
+    "options": [
+      "Três",
+      "Quatro",
+      "Cinco",
+      "Sete"
+    ],
+    "answer": 2,
+    "explanation": "C-I-N-C-O. São exatamente cinco letras.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 124,
+    "category": "Pegadinha",
+    "text": "Qual destes números romanos pode aumentar de valor se retirarmos uma de suas letras?",
+    "options": [
+      "IV",
+      "VI",
+      "XI",
+      "XV"
+    ],
+    "answer": 0,
+    "explanation": "Ao retirar o I de IV, passamos de quatro para cinco.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 129,
+    "category": "Pegadinha",
+    "text": "Qual símbolo devemos colocar entre os algarismos 7 e 8 para formar um número maior que 7 e menor que 8?",
+    "options": [
+      "O sinal de adição",
+      "O sinal de multiplicação",
+      "O sinal de divisão",
+      "Uma vírgula"
+    ],
+    "answer": 3,
+    "explanation": "O número 7,8 está entre 7 e 8.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 130,
+    "category": "Pegadinha",
+    "text": "Qual destes números, escrito por extenso, apresenta todas as suas letras em ordem alfabética?",
+    "options": [
+      "Cinco",
+      "Dez",
+      "Dois",
+      "Oito"
+    ],
+    "answer": 1,
+    "explanation": "D, E, Z. As três letras aparecem em ordem alfabética.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 138,
+    "category": "Pegadinha",
+    "text": "Um campeonato de videogame possui 100 participantes. A cada partida, exatamente um jogador é eliminado. Quantas partidas são necessárias para determinar um único campeão?",
+    "options": [
+      "50",
+      "99",
+      "100",
+      "101"
+    ],
+    "answer": 1,
+    "explanation": "Para sobrar um campeão, os outros 99 participantes precisam ser eliminados, independentemente da organização das partidas.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 139,
+    "category": "Pegadinha",
+    "text": "Qual número ímpar, escrito em inglês, se transforma na palavra 'par' em inglês quando retiramos sua primeira letra?",
+    "options": [
+      "Five",
+      "Nine",
+      "Seven",
+      "Three"
+    ],
+    "answer": 2,
+    "explanation": "Seven significa sete. Retirando o S, obtemos even, que significa par.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 145,
+    "category": "Conhecimentos",
+    "text": "Qual é o único número primo de dois algarismos que permanece igual quando invertemos a ordem de seus algarismos?",
+    "options": [
+      "11",
+      "33",
+      "77",
+      "99"
+    ],
+    "answer": 0,
+    "explanation": "Os números de dois algarismos iguais são múltiplos de 11. Entre eles, somente o próprio 11 é primo.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 148,
+    "category": "Pegadinha",
+    "text": "Qual destas palavras representa um número par, mas possui uma quantidade ímpar de letras?",
+    "options": [
+      "Vinte",
+      "Quatro",
+      "Seis",
+      "Oito"
+    ],
+    "answer": 0,
+    "explanation": "Vinte é um número par, mas V-I-N-T-E possui cinco letras.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 155,
+    "category": "Pegadinha",
+    "text": "Uma pessoa afirmou: 'Anteontem eu tinha 15 anos e, no ano que vem, farei 18 anos'. Em que dia essa pessoa faz aniversário?",
+    "options": [
+      "1º de janeiro",
+      "29 de fevereiro",
+      "31 de dezembro",
+      "30 de dezembro"
+    ],
+    "answer": 2,
+    "explanation": "Hoje é 1º de janeiro. Anteontem, em 30 de dezembro, ela tinha 15 anos. Ontem completou 16, neste ano completará 17 e no próximo completará 18.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 161,
+    "category": "Pegadinha",
+    "text": "Qual destes números é ímpar, mas se transforma em um número par quando invertemos a ordem de seus algarismos?",
+    "options": [
+      "37",
+      "27",
+      "53",
+      "91"
+    ],
+    "answer": 1,
+    "explanation": "O número 27 é ímpar. Invertendo seus algarismos, obtemos 72, que é par.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 165,
+    "category": "Conhecimentos",
+    "text": "Malba Tahan, autor do livro O Homem que Calculava, nasceu em qual país?",
+    "options": [
+      "Arábia Saudita",
+      "Iraque",
+      "Brasil",
+      "Egito"
+    ],
+    "answer": 2,
+    "explanation": "Apesar do pseudônimo árabe, Malba Tahan era Júlio César de Mello e Souza, professor brasileiro nascido no Rio de Janeiro.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 166,
+    "category": "Conhecimentos",
+    "text": "O nome Google foi inspirado em um termo matemático que representa o número 1 seguido de quantos zeros?",
+    "options": [
+      "10",
+      "100",
+      "1.000",
+      "Infinitos"
+    ],
+    "answer": 1,
+    "explanation": "O termo googol representa 10 elevado à centésima potência. O nome Google surgiu como um jogo de palavras com esse termo.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 167,
+    "category": "Pegadinha",
+    "text": "Qual destes famosos matemáticos recebeu o Prêmio Nobel de Matemática?",
+    "options": [
+      "Carl Friedrich Gauss",
+      "Isaac Newton",
+      "Leonhard Euler",
+      "Nenhum deles"
+    ],
+    "answer": 3,
+    "explanation": "Não existe uma categoria de Matemática no Prêmio Nobel.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 168,
+    "category": "Conhecimentos",
+    "text": "Qual é a origem histórica da palavra 'algoritmo'?",
+    "options": [
+      "Do nome de um matemático",
+      "Da combinação de álgebra e ritmo",
+      "De uma linguagem de programação",
+      "Do nome de uma calculadora grega"
+    ],
+    "answer": 0,
+    "explanation": "A palavra deriva da forma latinizada do nome de Al-Khwarizmi, matemático que viveu aproximadamente entre os séculos VIII e IX.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 169,
+    "category": "Conhecimentos",
+    "text": "Há mais de dois mil anos, Eratóstenes estimou a circunferência da Terra utilizando principalmente qual fenômeno?",
+    "options": [
+      "As fases da Lua",
+      "O movimento das marés",
+      "As sombras produzidas pelo Sol",
+      "A velocidade de uma tartaruga"
+    ],
+    "answer": 2,
+    "explanation": "Eratóstenes utilizou informações sobre sombras, ângulos e a distância entre duas cidades para estimar a circunferência terrestre.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 180,
+    "category": "Curiosidades",
+    "text": "Em qual planeta do Sistema Solar uma rotação completa em torno do próprio eixo demora mais que uma volta completa ao redor do Sol?",
+    "options": [
+      "Vênus",
+      "Marte",
+      "Júpiter",
+      "Terra"
+    ],
+    "answer": 0,
+    "explanation": "Vênus demora aproximadamente 243 dias terrestres para completar uma rotação e 225 para completar uma órbita.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 182,
+    "category": "Curiosidades",
+    "text": "Depois de Neil Armstrong, quem foi a segunda pessoa a pisar na superfície da Lua?",
+    "options": [
+      "Buzz Lightyear",
+      "Buzz Aldrin",
+      "Lance Armstrong",
+      "Yuri Gagarin"
+    ],
+    "answer": 1,
+    "explanation": "Buzz Aldrin participou da missão Apollo 11 e foi a segunda pessoa a caminhar na superfície lunar. Buzz Lightyear ficou no mundo dos brinquedos.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 183,
+    "category": "Curiosidades",
+    "text": "Em português, uma famosa ave servida nas festas de Natal tem o mesmo nome de um país sul-americano: peru. Em inglês, o nome dessa ave corresponde ao nome tradicional de qual outro país?",
+    "options": [
+      "Japão",
+      "México",
+      "Egito",
+      "Turquia"
+    ],
+    "answer": 3,
+    "explanation": "Em inglês, a ave é chamada de turkey, palavra que também corresponde ao nome tradicional da Turquia nesse idioma.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 184,
+    "category": "Curiosidades",
+    "text": "Qual é o maior deserto do planeta Terra?",
+    "options": [
+      "Antártida",
+      "Saara",
+      "Gobi",
+      "Atacama"
+    ],
+    "answer": 0,
+    "explanation": "A Antártida é um deserto polar devido à baixíssima precipitação. O Saara é o maior deserto quente.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 185,
+    "category": "Curiosidades",
+    "text": "Qual é a cor da pele de um urso polar por baixo de sua pelagem?",
+    "options": [
+      "Branca",
+      "Rosa",
+      "Preta",
+      "Cinza"
+    ],
+    "answer": 2,
+    "explanation": "A pele do urso polar é preta. Seus pelos são translúcidos e aparentam ser brancos.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 186,
+    "category": "Conhecimentos",
+    "text": "Apesar de serem conhecidos como algarismos arábicos, em qual região teve origem o sistema de numeração que utilizamos atualmente?",
+    "options": [
+      "Roma",
+      "Egito",
+      "Índia",
+      "Arábia Saudita"
+    ],
+    "answer": 2,
+    "explanation": "O sistema decimal posicional teve origem na Índia e foi difundido na Europa por estudiosos do mundo árabe.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 188,
+    "category": "Conhecimentos",
+    "text": "Ernő Rubik, inventor do cubo mágico, exercia qual profissão quando criou o famoso quebra-cabeça?",
+    "options": [
+      "Mágico profissional",
+      "Jogador de xadrez",
+      "Professor de Educação Física",
+      "Professor de Arquitetura"
+    ],
+    "answer": 3,
+    "explanation": "Rubik criou o cubo em 1974, buscando explorar relações espaciais e conceitos tridimensionais com seus estudantes.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 189,
+    "category": "Conhecimentos",
+    "text": "Antes da popularização dos computadores eletrônicos, a palavra 'computer' era utilizada em inglês para designar o quê?",
+    "options": [
+      "Uma pessoa que realizava cálculos",
+      "Uma máquina de escrever",
+      "Um professor de informática",
+      "Uma espécie de ábaco"
+    ],
+    "answer": 0,
+    "explanation": "Computador era também o nome de uma profissão. Diversas mulheres trabalharam como computadores humanos no programa espacial dos Estados Unidos.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 190,
+    "category": "Conhecimentos",
+    "text": "Etimologicamente, qual é o significado da palavra geometria?",
+    "options": [
+      "Estudo dos números",
+      "Desenho dos deuses",
+      "Medida da Terra",
+      "Medo dos triângulos"
+    ],
+    "answer": 2,
+    "explanation": "A palavra tem origem grega: geo significa Terra e metria está relacionada à medição.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 193,
+    "category": "Conhecimentos",
+    "text": "Segundo uma famosa narrativa da Antiguidade, onde Arquimedes estava quando teve a ideia que o levou a exclamar 'Eureka!'?",
+    "options": [
+      "Em uma banheira",
+      "Em uma biblioteca",
+      "Em uma corrida de bigas",
+      "Na fila do pão"
+    ],
+    "answer": 0,
+    "explanation": "Segundo o relato de Vitrúvio, Arquimedes percebeu o deslocamento da água enquanto tomava banho. A história é tradicional, mas sua autenticidade é discutida.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 198,
+    "category": "Pegadinha",
+    "text": "Qual destas palavras também representa um número válido no sistema de numeração romano?",
+    "options": [
+      "PIX",
+      "DVD",
+      "MIX",
+      "VIP"
+    ],
+    "answer": 2,
+    "explanation": "MIX representa 1009: M vale 1000 e IX vale 9. Os romanos já tinham MIX antes das redes sociais!",
+    "difficulty": "Média"
+  },
+  {
+    "id": 206,
+    "category": "Conhecimentos",
+    "text": "Em 1959, a Disney lançou uma animação educativa na qual um famoso personagem explora conceitos de geometria, música e Matemática. Quem era esse personagem?",
+    "options": [
+      "Pateta",
+      "Mickey Mouse",
+      "Pato Donald",
+      "Tio Patinhas"
+    ],
+    "answer": 2,
+    "explanation": "O Pato Donald protagonizou Donald no País da Matemágica, uma animação que explora aplicações da Matemática.",
+    "difficulty": "Média"
+  },
+  {
+    "id": 208,
+    "category": "Curiosidades",
+    "text": "Qual destes animais possui três corações?",
+    "options": [
+      "Crocodilo",
+      "Tubarão",
+      "Elefante",
+      "Polvo"
+    ],
+    "answer": 3,
+    "explanation": "Dois corações bombeiam sangue para as brânquias e o terceiro para o restante do corpo.",
+    "difficulty": "Média"
+  }
+]
