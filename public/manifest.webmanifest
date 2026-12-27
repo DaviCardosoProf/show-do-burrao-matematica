@@ -1,0 +1,16 @@
+{
+  "name": "Show do Burrão · Edição Matemática",
+  "short_name": "Burrão · Matemática",
+  "lang": "pt-BR",
+  "display": "standalone",
+  "start_url": "/",
+  "theme_color": "#260545",
+  "background_color": "#260545",
+  "icons": [
+    {
+      "src": "/estrela.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
