@@ -5,10 +5,10 @@
     VolumeX,
     Maximize,
     Minimize,
+    Monitor,
     MonitorPlay,
     CircleHelp,
     Play,
-    SlidersHorizontal,
     History,
     Users,
     Sparkles,
@@ -18,14 +18,10 @@
     Flag,
     RotateCcw,
     Download,
-    Award,
     BookOpen,
     Trophy,
     Check,
-    ListChecks,
     Star,
-    Mic,
-    Monitor,
   } from "@lucide/svelte";
   import Dialog from "./kit/Dialog.svelte";
   import { read, pref, full, download, beep } from "./kit/io";
@@ -361,7 +357,7 @@
               .name} venceu!{/if}
         </h1>
         <div class={["podium", { duo: rows.length === 2 }]}>
-          {#each rows.slice(0, 3) as t, i}
+          {#each rows.slice(0, 3) as t}
             <div
               class={[
                 "winner",

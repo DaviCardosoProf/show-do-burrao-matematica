@@ -435,7 +435,8 @@ export function restore(
     g.deadline = 0;
     g.remaining = raw.until ? Math.max(0, raw.until - now) : raw.left;
     g.phase = raw.ended ? "end" : raw.answer === null ? "pause" : "reveal";
-    g.last = g.log.at(-1) ?? null;
+    // Legacy saves keep the previous answer in the log during the next turn.
+    g.last = raw.answer === null ? null : (g.log.at(-1) ?? null);
     g.mistakes = g.log.filter((e) => !e.points).map((e) => e.id);
     return g;
   } catch {

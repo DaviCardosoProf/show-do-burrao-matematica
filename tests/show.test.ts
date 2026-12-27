@@ -128,6 +128,39 @@ describe("Ao vivo", () => {
     expect(r?.phase).toBe("pause");
     expect(r?.remaining).toBe(15000);
   });
+  it("retoma uma vez em aberto sem revelar a resposta da rodada anterior", () => {
+    const [previous, current] = bank;
+    const g = restore({
+      players: teams.map((t) => ({ ...t, used: [], score: 0 })),
+      deck: bank.slice(2).map((q) => q.id),
+      q: current.id,
+      turn: 1,
+      rounds: 2,
+      clock: 30000,
+      left: 12000,
+      until: 0,
+      answer: null,
+      ended: false,
+      gone: [],
+      log: [
+        [
+          1,
+          teams[0].name,
+          previous.id,
+          previous.text,
+          previous.options[previous.answer],
+          previous.options[previous.answer],
+          10,
+        ],
+      ],
+    })!;
+    expect(g.log).toHaveLength(1);
+    expect(act(g, "resume", 0, 100)).toBe(true);
+    expect(projector(g).last).toBeNull();
+    expect(g.current).toBe(current.id);
+    expect(act(g, "answer", current.answer, 130)).toBe(true);
+    expect(g.log[1].id).toBe(current.id);
+  });
   it("escapa nomes e inclui explicações no CSV", () => {
     const g = match();
     g.players[0].name = '=ABC"def';
