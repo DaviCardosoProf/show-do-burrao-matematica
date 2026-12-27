@@ -2018,3 +2018,49 @@ button.playingCard.shown {
     gap: 9px;
   }
 }
+.mixer label {
+  display: block;
+  font-size: 19px;
+}
+.mixer svg,
+.mixer b {
+  color: var(--accent);
+}
+.mixer label input {
+  display: block;
+  width: 100%;
+  margin-block: 4px -6px;
+}
+.mixer .switch {
+  text-align: left;
+  min-height: 46px;
+}
+.mixer .switch i {
+  flex: none;
+}
+.mixer p {
+  font-size: 16px;
+  color: var(--dim);
+  line-height: 1.35;
+}
+.mixer > .row button {
+  flex: 1;
+  padding-inline: 7px;
+  min-height: 50px;
+}
+@media (max-width: 410px) {
+  .mixer .switch,
+  .mixer label,
+  .mixer button {
+    font-size: 16px;
+  }
+  .mixer .switch .row {
+    gap: 6px;
+  }
+  .mixer .switch i {
+    width: 44px;
+  }
+  .mixer .switch[aria-checked="true"] i:before {
+    translate: 15px;
+  }
+}

@@ -35,6 +35,14 @@ Cada ajuda pode ser usada uma vez por equipe. O relógio para durante a consulta
   <img src="docs/explicacao.png" alt="Retirar o I de IV aumenta o valor de quatro para cinco." width="100%">
 </picture>
 
+## Música e efeitos
+
+A abertura tem cordas dedilhadas, sopros e percussão. Durante as perguntas, um acompanhamento instrumental dá espaço à leitura. A batida muda nas cartas e nos dez segundos finais. A explicação fica em silêncio depois do efeito de resposta.
+
+Abra **Música e efeitos** pelo alto-falante. Ajuste os dois volumes separadamente ou desative o suspense final. O relógio pausa durante o ajuste. As preferências ficam neste navegador. Use **M** durante a partida para silenciar ou reativar o áudio.
+
+As trilhas originais e os efeitos foram criados para o jogo com o Sound, editados e mixados com Web Audio. O áudio começa após a primeira interação e só toca na janela do professor. Se usar um projetor, selecione a saída de som no computador.
+
 ## Controles e funcionamento offline
 
 - **1 a 4** selecionam uma resposta ou uma carta e registram votos na consulta por placas.

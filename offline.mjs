@@ -29,6 +29,17 @@ self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise
 self.addEventListener('fetch',e=>{
  const url=new URL(e.request.url);
  if(e.request.method!=='GET'||url.origin!==location.origin||!files.includes(url.pathname))return;
- e.respondWith(caches.open(name).then(cache=>cache.match(url.pathname)).then(hit=>hit||fetch(e.request)));
+ e.respondWith(caches.open(name).then(cache=>cache.match(url.pathname)).then(async hit=>{
+   if(!hit)return fetch(e.request);
+   const range=e.request.headers.get("range");
+   if(!range||!url.pathname.startsWith("/audio/"))return hit;
+   const match=/^bytes=([0-9]*)-([0-9]*)$/.exec(range);
+   if(!match)return hit;
+   const data=await hit.arrayBuffer(),size=data.byteLength;
+   const start=match[1]?Number(match[1]):Math.max(0,size-Number(match[2]));
+   const end=match[1]&&match[2]?Math.min(size-1,Number(match[2])):size-1;
+   if(start>end)return new Response(null,{status:416,headers:{"Content-Range":"bytes */"+size}});
+   return new Response(data.slice(start,end+1),{status:206,headers:{"Content-Type":"audio/mpeg","Content-Range":"bytes "+start+"-"+end+"/"+size,"Content-Length":String(end-start+1),"Accept-Ranges":"bytes"}});
+ }));
 });`;
 writeFileSync("dist/sw.js", worker);

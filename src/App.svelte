@@ -24,7 +24,9 @@
     Star,
   } from "@lucide/svelte";
   import Dialog from "./kit/Dialog.svelte";
-  import { read, pref, full, download, beep } from "./kit/io";
+  import { read, pref, full, download } from "./kit/io";
+  import { Studio, type Track } from "./audio";
+  import { Music2, AudioLines, Timer } from "@lucide/svelte";
   import { math, slug, name, guide } from "./edition";
   import {
     bank,
@@ -69,16 +71,59 @@
     window2: Window | null = null;
   let rows = $derived(view ? rank(view) : []);
   let time = $state(0),
-    interrupted = false;
+    interrupted = $state(false);
   const guideTitle = "Como jogar";
   function notify(m: string) {
     message = m;
     clearTimeout(timer);
     timer = setTimeout(() => (message = ""), 3200);
   }
-  function ring(hz: number) {
-    if (sound && !viewer) beep(hz);
+  const studio = viewer
+    ? null
+    : new Studio(() =>
+        notify("Não foi possível tocar o áudio. A partida pode continuar."),
+      );
+  const savedLevel = (id: string, initial: number) => {
+    const n = read(slug + id, initial);
+    return Number.isFinite(n) ? Math.max(0, Math.min(100, n)) : initial;
+  };
+  let music = $state(savedLevel("-musica", 32));
+  let effects = $state(savedLevel("-efeitos", 64));
+  let urgency = $state(read(slug + "-suspense", true));
+  let hidden = $state(false);
+  function volume() {
+    studio?.settings(sound && !hidden, music, effects);
   }
+  function toggleSound() {
+    sound = !sound;
+    if (sound && !music && !effects) {
+      music = 32;
+      effects = 64;
+    }
+    volume();
+    studio?.unlock();
+  }
+  $effect(() => {
+    if (viewer) return;
+    pref(slug + "-som", sound);
+    pref(slug + "-musica", music);
+    pref(slug + "-efeitos", effects);
+    pref(slug + "-suspense", urgency);
+    volume();
+  });
+  const soundtrack = $derived.by((): Track | null => {
+    if (modal === "audio" || !game) return "abertura";
+    if (game.phase === "play")
+      return urgency && game.settings.seconds > 0 && time <= 10000
+        ? "suspense"
+        : "rodada";
+    if (game.phase === "cards" && game.flipped < 0) return "suspense";
+    if (game.phase === "end") return "vitoria";
+    return null;
+  });
+  $effect(() => {
+    studio?.track(soundtrack);
+  });
   function project() {
     if (viewer) return;
     const board = game ? projector(game) : null;
@@ -115,9 +160,24 @@
       g.turn !== game.turn ||
       g.current !== game.current ||
       action === "next";
-    if (g.phase === "reveal") ring(g.last?.points ? 842 : 188);
-    else if (action === "flip" || action === "skip" || action === "next")
-      ring(570);
+    if (g.phase === "reveal" && game.phase !== "reveal")
+      studio?.cue(
+        g.last?.choice === -1 ? "esgotado" : g.last?.points ? "acerto" : "erro",
+      );
+    else if (g.phase === "end" && game.phase !== "review")
+      studio?.cue("aplausos");
+    else if (g.phase === "review" && action === "answer")
+      studio?.cue(
+        g.reviewChoice === find(g.mistakes[g.reviewIndex]).answer
+          ? "acerto"
+          : "erro",
+      );
+    else if (action === "vote" || action === "pick") studio?.cue("voto");
+    else if (action === "flip") studio?.cue("carta");
+    else if (action === "skip") studio?.cue("pular");
+    else if (action === "cards" || action === "plates" || action === "crowd")
+      studio?.cue("ajuda");
+    else if (action === "next" || action === "resume") studio?.cue("proxima");
     commit(g);
     if (moved) top();
   }
@@ -127,7 +187,7 @@
     time = remaining(view);
     if (!time && !viewer) change("tick");
     else if (prev !== Math.ceil(time / 1000) && time > 0 && time <= 5000)
-      ring(408);
+      studio?.cue("tempo");
   }
   function begin(confirmed = false) {
     if (saved && saved.phase !== "end" && !confirmed) {
@@ -140,7 +200,7 @@
       setup = false;
       message = "";
       commit(g);
-      ring(700);
+      studio?.cue("proxima");
       top();
     } catch (e) {
       notify((e as Error).message);
@@ -214,6 +274,10 @@
       e.target instanceof HTMLSelectElement
     )
       return;
+    if (e.key.toLowerCase() === "m") {
+      toggleSound();
+      return;
+    }
     if (/^[1-4]$/.test(e.key)) {
       change(
         game.phase === "cards"
@@ -251,6 +315,15 @@
   }
   onMount(() => {
     ready = true;
+    const gesture = () => studio?.unlock();
+    const visibility = () => {
+      hidden = document.hidden && (!window2 || window2.closed);
+    };
+    if (studio) {
+      document.addEventListener("click", gesture, true);
+      document.addEventListener("keydown", gesture, true);
+      document.addEventListener("visibilitychange", visibility);
+    }
     if ("BroadcastChannel" in window) channel = new BroadcastChannel(bus);
     if (viewer) {
       receive(read<Board | null>(bus, null));
@@ -274,6 +347,10 @@
     window.addEventListener("storage", update);
     const check = setInterval(clock, 125);
     return () => {
+      document.removeEventListener("click", gesture, true);
+      document.removeEventListener("keydown", gesture, true);
+      document.removeEventListener("visibilitychange", visibility);
+      studio?.dispose();
       clearInterval(check);
       clearTimeout(timer);
       channel?.close();
@@ -316,15 +393,11 @@
       </button>
       <button
         class="flat icon"
-        title={sound ? "Desligar som" : "Ligar som"}
-        aria-label={sound ? "Desligar som" : "Ligar som"}
-        onclick={() => {
-          sound = !sound;
-          pref(slug + "-som", sound);
-          ring(640);
-        }}
+        title="Música e efeitos"
+        aria-label="Música e efeitos"
+        onclick={() => show("audio")}
       >
-        {#if sound}<Volume2 />{:else}<VolumeX />{/if}
+        {#if sound && (music || effects)}<Volume2 />{:else}<VolumeX />{/if}
       </button>
       <button
         class="flat icon"
@@ -474,19 +547,91 @@
 </main>
 {#if modal}
   <Dialog
-    title={modal === "guide"
-      ? guideTitle
-      : modal === "end"
-        ? "Encerrar partida?"
-        : modal === "history"
-          ? "Histórico da partida"
-          : modal === "scores"
-            ? "Placar parcial"
-            : "Começar outra partida?"}
+    title={modal === "audio"
+      ? "Música e efeitos"
+      : modal === "guide"
+        ? guideTitle
+        : modal === "end"
+          ? "Encerrar partida?"
+          : modal === "history"
+            ? "Histórico da partida"
+            : modal === "scores"
+              ? "Placar parcial"
+              : "Começar outra partida?"}
     wide={modal === "history"}
     {close}
   >
-    {#if modal === "guide"}
+    {#if modal === "audio"}
+      <div class="stack mixer">
+        <button
+          class="flat switch between"
+          role="switch"
+          aria-checked={sound}
+          onclick={toggleSound}
+        >
+          <span class="row">
+            {#if sound}<Volume2 />{:else}<VolumeX />{/if}Som do jogo
+          </span><i></i>
+        </button>
+        <label>
+          <span class="between">
+            <span class="row"><Music2 />Música</span><b>{music}%</b>
+          </span>
+          <input
+            type="range"
+            min="0"
+            max="100"
+            step="1"
+            disabled={!sound}
+            aria-label="Volume da música"
+            bind:value={music}
+            oninput={() => studio?.unlock()}
+          />
+        </label>
+        <label>
+          <span class="between">
+            <span class="row"><AudioLines />Efeitos</span><b>{effects}%</b>
+          </span>
+          <input
+            type="range"
+            min="0"
+            max="100"
+            step="1"
+            disabled={!sound}
+            aria-label="Volume dos efeitos"
+            bind:value={effects}
+            onchange={() => {
+              volume();
+              studio?.unlock();
+              studio?.cue("carta");
+            }}
+          />
+        </label>
+        <button
+          class="flat switch between"
+          role="switch"
+          disabled={!sound || !music}
+          aria-checked={urgency}
+          onclick={() => (urgency = !urgency)}
+        >
+          <span class="row"><Timer />Suspense nos 10 s finais</span><i></i>
+        </button>
+        <p>
+          Use M durante a partida para ligar ou desligar o som. O áudio sai
+          apenas na janela do professor.
+        </p>
+        <div class="row">
+          <button
+            disabled={!sound || !effects}
+            onclick={() => studio?.cue("acerto")}
+          >
+            Testar efeito
+          </button><button class="primary" onclick={close}>
+            {interrupted ? "Retomar" : "Concluir"}
+          </button>
+        </div>
+      </div>
+    {:else if modal === "guide"}
       <div class="stack help">
         <h3>1. Prepare o palco</h3>
         <p>
