@@ -23,11 +23,12 @@
     Check,
     Star,
   } from "@lucide/svelte";
+  import Guide from "./kit/Guide.svelte";
   import Dialog from "./kit/Dialog.svelte";
   import { read, pref, full, download } from "./kit/io";
   import { Studio, type Track } from "./audio";
   import { Music2, AudioLines, Timer } from "@lucide/svelte";
-  import { math, slug, name, guide } from "./edition";
+  import { math, slug, name } from "./edition";
   import {
     bank,
     find,
@@ -111,8 +112,10 @@
     pref(slug + "-suspense", urgency);
     volume();
   });
+  let preview = $state<Track>("abertura");
   const soundtrack = $derived.by((): Track | null => {
-    if (modal === "audio" || !game) return "abertura";
+    if (modal === "audio") return preview;
+    if (!game) return "abertura";
     if (game.phase === "play")
       return urgency && game.settings.seconds > 0 && time <= 10000
         ? "suspense"
@@ -233,6 +236,7 @@
     modal = kind;
   }
   function close() {
+    preview = "abertura";
     modal = "";
     if (interrupted && game?.phase === "pause") change("resume");
     interrupted = false;
@@ -545,19 +549,19 @@
     </section>
   {/if}
 </main>
-{#if modal}
+{#if modal === "guide"}
+  <Guide {close} />
+{:else if modal}
   <Dialog
     title={modal === "audio"
       ? "Música e efeitos"
-      : modal === "guide"
-        ? guideTitle
-        : modal === "end"
-          ? "Encerrar partida?"
-          : modal === "history"
-            ? "Histórico da partida"
-            : modal === "scores"
-              ? "Placar parcial"
-              : "Começar outra partida?"}
+      : modal === "end"
+        ? "Encerrar partida?"
+        : modal === "history"
+          ? "Histórico da partida"
+          : modal === "scores"
+            ? "Placar parcial"
+            : "Começar outra partida?"}
     wide={modal === "history"}
     {close}
   >
@@ -573,6 +577,23 @@
             {#if sound}<Volume2 />{:else}<VolumeX />{/if}Som do jogo
           </span><i></i>
         </button>
+        <label class="between">
+          <span class="row"><Music2 />Ouvir trilha</span>
+          <select
+            aria-label="Ouvir trilha"
+            bind:value={preview}
+            disabled={!sound}
+            onchange={() => studio?.unlock()}
+          >
+            <option value="abertura">Abertura</option><option value="rodada">
+              Rodada
+            </option><option value="suspense">Reta final</option><option
+              value="vitoria"
+            >
+              Vitória
+            </option>
+          </select>
+        </label>
         <label>
           <span class="between">
             <span class="row"><Music2 />Música</span><b>{music}%</b>
@@ -630,33 +651,6 @@
             {interrupted ? "Retomar" : "Concluir"}
           </button>
         </div>
-      </div>
-    {:else if modal === "guide"}
-      <div class="stack help">
-        <h3>1. Prepare o palco</h3>
-        <p>
-          Forme de duas a cinco equipes. Em cada rodada, todas respondem uma
-          vez. O acerto soma os pontos escolhidos e o erro não desconta.
-        </p>
-        <h3>2. Ouça a equipe</h3>
-        <p>
-          Toque na resposta ou use 1 a 4. Espaço pausa e retoma. Enter avança
-          depois da explicação. Cada ajuda pode ser usada uma vez por equipe.
-        </p>
-        <p>
-          <b>Pular</b> troca a pergunta. <b>Cartas</b> elimina de zero a três
-          alternativas erradas. Com <b>Placas</b>, conte os votos da turma. Na
-          <b>Galera</b>, abra uma discussão.
-        </p>
-        <h3>3. Projete e revise</h3>
-        <p>
-          Use <b>Abrir telão</b> no computador. Mova a nova janela para o projetor
-          no modo de área de trabalho estendida. A turma vê a partida, sem os controles
-          do professor. Revise os erros ao final, sem mudar a pontuação.
-        </p>
-        <a href={guide} target="_blank" rel="noreferrer">
-          Guia de aula e materiais ↗
-        </a>
       </div>
     {:else if modal === "history" && game}
       <div class="stack history">

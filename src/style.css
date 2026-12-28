@@ -2018,6 +2018,19 @@ button.playingCard.shown {
     gap: 9px;
   }
 }
+.mixer label.between {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.mixer select {
+  min-width: 46%;
+  min-height: 44px;
+  color: var(--accent);
+  font: inherit;
+  padding: 6px 12px;
+}
 .mixer label {
   display: block;
   font-size: 19px;

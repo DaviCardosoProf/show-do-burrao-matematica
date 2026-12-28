@@ -1,0 +1,44 @@
+{
+  "name": "Show do Burrão · Matemática",
+  "title": "Como jogar",
+  "accent": "#ffda45",
+  "bg": "#290841",
+  "glow": "#7731a5",
+  "slides": [
+    {
+      "heading": "Prepare o palco",
+      "text": "Monte de duas a cinco equipes. Escolha a categoria, o número de rodadas, o tempo e os pontos por acerto. Toque em Iniciar partida.",
+      "note": "Para projetar só o jogo, use Abrir telão e mova a nova janela para o projetor.",
+      "alt": "Equipes e configurações antes da partida.",
+      "image": "mate-setup.webp"
+    },
+    {
+      "heading": "Investigue a pergunta",
+      "text": "Leia o desafio sobre os números romanos e dê tempo para a equipe explicar sua escolha. Toque na alternativa ou use as teclas de 1 a 4.",
+      "note": "Espaço pausa e retoma. Cada equipe responde uma vez por rodada.",
+      "alt": "Pergunta de números romanos com quatro alternativas.",
+      "image": "mate-play.webp"
+    },
+    {
+      "heading": "Peça uma ajuda",
+      "text": "Pular troca a pergunta. Em Cartas, vire uma carta para eliminar de zero a três opções erradas. Placas recolhe votos e Galera abre a discussão.",
+      "note": "Com as ajudas ativadas, cada equipe pode usar cada recurso uma vez na partida.",
+      "alt": "Quatro cartas viradas para baixo.",
+      "image": "mate-cards.webp"
+    },
+    {
+      "heading": "Confira o raciocínio",
+      "text": "Compare a solução com o argumento da equipe. Discuta o que mudou ao retirar uma letra do número romano.",
+      "note": "O acerto soma os pontos escolhidos. O erro não desconta. Enter avança.",
+      "alt": "Alternativa correta e explicação da resposta.",
+      "image": "mate-reveal.webp"
+    },
+    {
+      "heading": "Celebre o resultado",
+      "text": "Confira a classificação e use Revisar erros para retomar as perguntas que causaram mais dúvida, sem mudar o placar.",
+      "note": "Quer outra disputa? Comece uma nova partida ou exporte os resultados.",
+      "alt": "Pódio com a equipe vencedora.",
+      "image": "mate-final.webp"
+    }
+  ]
+}

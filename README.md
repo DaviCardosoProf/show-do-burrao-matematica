@@ -1,6 +1,6 @@
 [![Show do Burrão · Edição Matemática · 66 perguntas para duas a cinco equipes](docs/capa.png)](https://show-do-burrao-matematica.vercel.app/)
 
-[**Jogar agora**](https://show-do-burrao-matematica.vercel.app/) &nbsp; · &nbsp; [Experimentar uma pergunta](https://davicardosoprof.github.io/show-do-burrao/matematica/) &nbsp; · &nbsp; [Folha de atividade](https://davicardosoprof.github.io/materiais/#show-do-burrao-matematica) &nbsp; · &nbsp; [Portfólio](https://davicardosoprof.github.io/)
+[**Jogar agora**](https://show-do-burrao-matematica.vercel.app/) &nbsp; · &nbsp; [Experimentar uma pergunta](https://davicardosoprof.github.io/show-do-burrao/matematica/) &nbsp; · &nbsp; [Guia visual](https://davicardosoprof.github.io/show-do-burrao/matematica/#como-jogar) &nbsp; · &nbsp; [Portfólio](https://davicardosoprof.github.io/)
 
 **Como um número pode aumentar quando apagamos uma letra?** Peça às equipes que escrevam o valor de IV, VI, XI e XV. Deixe que defendam suas hipóteses antes de mostrar a explicação.
 
@@ -39,7 +39,7 @@ Cada ajuda pode ser usada uma vez por equipe. O relógio para durante a consulta
 
 A abertura tem cordas dedilhadas, sopros e percussão. Durante as perguntas, um acompanhamento instrumental dá espaço à leitura. A batida muda nas cartas e nos dez segundos finais. A explicação fica em silêncio depois do efeito de resposta.
 
-Abra **Música e efeitos** pelo alto-falante. Ajuste os dois volumes separadamente ou desative o suspense final. O relógio pausa durante o ajuste. As preferências ficam neste navegador. Use **M** durante a partida para silenciar ou reativar o áudio.
+Abra **Música e efeitos** pelo alto-falante. Use **Ouvir trilha** para experimentar a abertura, a rodada, a reta final e a vitória. Ajuste os dois volumes separadamente ou desative o suspense final. O relógio pausa durante o ajuste. As preferências ficam neste navegador. Use **M** durante a partida para silenciar ou reativar o áudio.
 
 As trilhas originais e os efeitos foram criados para o jogo com o Sound, editados e mixados com Web Audio. O áudio começa após a primeira interação e só toca na janela do professor. Se usar um projetor, selecione a saída de som no computador.
 
