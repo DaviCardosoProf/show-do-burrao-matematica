@@ -7,8 +7,6 @@
     Minus,
     Pencil,
     Play,
-    Trash2,
-    Check,
     Shuffle,
     Search,
     BookOpen,
@@ -22,13 +20,13 @@
     find,
     colors,
     portraits,
-    names,
     team,
     type Team,
     type Settings,
   } from "./game";
   import { category } from "./edition";
   import Dialog from "./kit/Dialog.svelte";
+  import TeamEditor from "./TeamEditor.svelte";
   import Face from "./Face.svelte";
   let {
     teams = $bindable(),
@@ -44,7 +42,6 @@
   const categories = [...new Set(bank.map((q) => q.category))];
   let max = $derived(limit(options, teams.length));
   let editing = $state(-1),
-    draft = $state<Team>(team(0)),
     chooser = $state(false),
     query = $state("");
   function adjust() {
@@ -59,27 +56,11 @@
       colors.findIndex((_, i) => !teams.some((t) => t.color === i)),
     );
     next.face = portraits.findIndex((_, i) => !teams.some((t) => t.face === i));
-    if (teams.some((t) => t.name === next.name))
-      next.name = "Equipe " + (teams.length + 1);
+    let i = teams.length + 1;
+    while (teams.some((t) => t.name.toLowerCase() === next.name.toLowerCase()))
+      next.name = "Equipe " + i++;
     teams.push(next);
     adjust();
-  }
-  function save() {
-    draft.name = draft.name.trim();
-    if (
-      !draft.name ||
-      teams.some(
-        (t, i) =>
-          i !== editing && t.name.toLowerCase() === draft.name.toLowerCase(),
-      )
-    )
-      return;
-    const other = teams.find(
-      (t, i) => t.color === draft.color && i !== editing,
-    );
-    if (other) other.color = teams[editing].color;
-    teams[editing] = { ...draft };
-    editing = -1;
   }
   const norm = (s: string) =>
     s
@@ -87,14 +68,6 @@
       .replace(/[\u0300-\u036f]/g, "")
       .toLowerCase()
       .trim();
-  let duplicated = $derived(
-    !draft.name.trim() ||
-      teams.some(
-        (t, i) =>
-          i !== editing &&
-          t.name.toLowerCase() === draft.name.trim().toLowerCase(),
-      ),
-  );
 </script>
 
 <section class="setup enter">
@@ -103,7 +76,6 @@
       <ArrowLeft />
     </button>
     <h1>Preparar partida</h1>
-    <div class="host" aria-hidden="true"></div>
   </div>
   <div class="columns">
     <div class="card stack">
@@ -117,7 +89,6 @@
           style:--team={colors[t.color]}
           aria-label={"Editar " + t.name}
           onclick={() => {
-            draft = { ...t };
             editing = i;
           }}
         >
@@ -218,65 +189,22 @@
   </div>
 </section>
 {#if editing >= 0}
-  <Dialog title="Editar equipe" close={() => (editing = -1)}>
-    <form
-      class="stack editor"
-      onsubmit={(e) => {
-        e.preventDefault();
-        save();
-      }}
-    >
-      <div class="row">
-        <Face team={draft} /><label class="grow">
-          Nome<input
-            class="fill"
-            bind:value={draft.name}
-            maxlength="23"
-            required
-          />
-        </label>
-      </div>
-      {#if duplicated}<p role="alert">
-          Use um nome diferente para cada equipe.
-        </p>{/if}
-      <b>Personagem</b>
-      <div class="choices">
-        {#each portraits as label, face}<button
-            type="button"
-            aria-label={label}
-            aria-pressed={draft.face === face}
-            onclick={() => (draft.face = face)}
-          >
-            <Face team={{ ...draft, face }} />
-          </button>{/each}
-      </div>
-      <b>Cor da equipe</b>
-      <div class="choices">
-        {#each colors as color, k}<button
-            type="button"
-            class="color"
-            style:background={color}
-            aria-label={names[k]}
-            aria-pressed={draft.color === k}
-            onclick={() => (draft.color = k)}
-          >
-            {#if draft.color === k}<Check />{/if}
-          </button>{/each}
-      </div>
-      <button class="primary" disabled={duplicated}>Salvar equipe</button>
-      {#if teams.length > 2}<button
-          type="button"
-          class="flat"
-          onclick={() => {
-            teams.splice(editing, 1);
-            editing = -1;
-            adjust();
-          }}
-        >
-          <Trash2 />Remover equipe
-        </button>{/if}
-    </form>
-  </Dialog>
+  <TeamEditor
+    initial={teams[editing]}
+    others={teams.filter((_, i) => i !== editing)}
+    close={() => (editing = -1)}
+    commit={(choice) => {
+      teams[editing] = choice;
+      editing = -1;
+    }}
+    remove={teams.length > 2
+      ? () => {
+          teams.splice(editing, 1);
+          editing = -1;
+          adjust();
+        }
+      : undefined}
+  />
 {:else if chooser}
   <Dialog wide title="Pergunta de abertura" close={() => (chooser = false)}>
     <div class="stack chooser">

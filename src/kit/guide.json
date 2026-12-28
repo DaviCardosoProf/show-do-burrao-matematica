@@ -13,6 +13,13 @@
       "image": "mate-setup.webp"
     },
     {
+      "heading": "Escolha o personagem",
+      "text": "Toque na equipe e escolha uma das 20 versões do Burrão inspiradas em matemáticos e cientistas. Defina o nome e a cor e toque em Salvar equipe.",
+      "note": "Consegue reconhecer Einstein pelo cabelo e pelo bigode? Toque no retrato para conferir o nome.",
+      "alt": "Burrão com o cabelo e o bigode de Albert Einstein na prévia da equipe azul.",
+      "image": "mate-editor.webp"
+    },
+    {
       "heading": "Investigue a pergunta",
       "text": "Leia o desafio sobre os números romanos e dê tempo para a equipe explicar sua escolha. Toque na alternativa ou use as teclas de 1 a 4.",
       "note": "Espaço pausa e retoma. Cada equipe responde uma vez por rodada.",

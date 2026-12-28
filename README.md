@@ -13,7 +13,7 @@ Este quiz traz **66 perguntas com explicações** para jogar com a turma. O prof
 
 ## Uma partida em sala
 
-1. Em **Preparar partida**, monte de duas a cinco equipes. Toque em uma delas para mudar o nome, a cor ou o personagem.
+1. Em **Preparar partida**, monte de duas a cinco equipes. Toque na equipe para mudar o nome e escolher entre 10 cores e 20 versões do Burrão inspiradas em matemáticos e cientistas.
 2. Escolha a categoria, as rodadas, o tempo e os pontos por acerto. Para reproduzir o exemplo, abra **Escolher pergunta de abertura** e procure por **números romanos**.
 3. Para projetar, selecione **Abrir telão** e mova a segunda janela para a tela estendida do mesmo computador. Na janela do professor, marque a resposta da equipe. Também é possível jogar em uma única janela.
 4. Cada equipe responde uma vez por rodada. O jogo sorteia perguntas sem repetição e reserva uma troca por equipe quando as ajudas estão ativas.
