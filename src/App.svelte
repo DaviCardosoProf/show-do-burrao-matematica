@@ -236,6 +236,8 @@
     modal = kind;
   }
   function close() {
+    if (modal === "guide" && location.hash === "#como-jogar")
+      history.replaceState(null, "", location.pathname + location.search);
     preview = "abertura";
     modal = "";
     if (interrupted && game?.phase === "pause") change("resume");
@@ -344,6 +346,7 @@
           if (e.data?.sync) project();
         };
       project();
+      if (location.hash === "#como-jogar") show("guide");
     }
     const update = (e: StorageEvent) => {
       if (viewer && e.key === bus) receive(read(bus, null));
@@ -550,7 +553,18 @@
   {/if}
 </main>
 {#if modal === "guide"}
-  <Guide {close} />
+  <Guide
+    {close}
+    action={!game && !saved && !setup
+      ? {
+          label: "Preparar partida",
+          run: () => {
+            setup = true;
+            top();
+          },
+        }
+      : undefined}
+  />
 {:else if modal}
   <Dialog
     title={modal === "audio"
