@@ -2,6 +2,8 @@
 
 [**Jogar agora**](https://show-do-burrao-matematica.vercel.app/) &nbsp; · &nbsp; [Experimentar uma pergunta](https://davicardosoprof.github.io/show-do-burrao/matematica/) &nbsp; · &nbsp; [Guia visual](https://davicardosoprof.github.io/show-do-burrao/matematica/#como-jogar) &nbsp; · &nbsp; [Portfólio](https://davicardosoprof.github.io/)
 
+© 2026 Davi Cardoso. Todos os direitos reservados. [Termos de uso](public/direitos.txt) · [Como citar](CITATION.cff)
+
 **Como um número pode aumentar quando apagamos uma letra?** Peça às equipes que escrevam o valor de IV, VI, XI e XV. Deixe que defendam suas hipóteses antes de mostrar a explicação.
 
 Este quiz traz **66 perguntas com explicações** para jogar com a turma. O professor conduz a partida em um único dispositivo. Os estudantes podem participar sem celular ou cadastro.

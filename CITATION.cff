@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Ao citar o jogo, informe autor, título e endereço da versão utilizada."
+type: software
+title: "Show do Burrão · Edição Matemática"
+authors:
+  - family-names: "Cardoso"
+    given-names: "Davi"
+repository-code: "https://github.com/DaviCardosoProf/show-do-burrao-matematica"
+url: "https://show-do-burrao-matematica.vercel.app/"
+license-url: "https://github.com/DaviCardosoProf/show-do-burrao-matematica/blob/main/LICENSE"
