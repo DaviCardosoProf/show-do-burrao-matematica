@@ -73,7 +73,7 @@
   let rows = $derived(view ? rank(view) : []);
   let time = $state(0),
     interrupted = $state(false);
-  const guideTitle = "Como jogar";
+  const guideTitle = "Como usar";
   function notify(m: string) {
     message = m;
     clearTimeout(timer);
@@ -236,7 +236,7 @@
     modal = kind;
   }
   function close() {
-    if (modal === "guide" && location.hash === "#como-jogar")
+    if (modal === "guide" && ["#como-usar", "#como-jogar"].includes(location.hash))
       history.replaceState(null, "", location.pathname + location.search);
     preview = "abertura";
     modal = "";
@@ -346,7 +346,7 @@
           if (e.data?.sync) project();
         };
       project();
-      if (location.hash === "#como-jogar") show("guide");
+      if (["#como-usar", "#como-jogar"].includes(location.hash)) show("guide");
     }
     const update = (e: StorageEvent) => {
       if (viewer && e.key === bus) receive(read(bus, null));
@@ -539,7 +539,7 @@
                 : "Preparar partida"}
             </button>
             {#if !saved}<button class="big" onclick={() => show("guide")}>
-                <BookOpen />Como jogar
+                <BookOpen />Como usar
               </button>{/if}
           </div>
           <div class="facts row">
